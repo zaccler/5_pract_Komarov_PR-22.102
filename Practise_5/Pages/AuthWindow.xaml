@@ -1,0 +1,38 @@
+﻿<Window x:Class="Practise_5.AuthWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Вход / Регистрация" Height="420" Width="420"
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize">
+    <Grid Margin="16">
+        <TabControl>
+            <TabItem Header="Вход">
+                <StackPanel Margin="12">
+                    <TextBlock Text="Логин"/>
+                    <TextBox x:Name="LoginUsername" Height="34" Margin="0,4,0,10"/>
+
+                    <TextBlock Text="Пароль"/>
+                    <PasswordBox x:Name="LoginPassword" Height="34" Margin="0,4,0,10"/>
+
+                    <Button Content="Войти" Height="38" Click="Login_Click"/>
+                    <TextBlock x:Name="LoginError" Foreground="Tomato" Margin="0,10,0,0"/>
+                </StackPanel>
+            </TabItem>
+
+            <TabItem Header="Регистрация">
+                <StackPanel Margin="12">
+                    <TextBlock Text="Логин"/>
+                    <TextBox x:Name="RegUsername" Height="34" Margin="0,4,0,10"/>
+
+                    <TextBlock Text="Email"/>
+                    <TextBox x:Name="RegEmail" Height="34" Margin="0,4,0,10"/>
+
+                    <TextBlock Text="Пароль"/>
+                    <PasswordBox x:Name="RegPassword" Height="34" Margin="0,4,0,10"/>
+
+                    <Button Content="Зарегистрироваться" Height="38" Click="Register_Click"/>
+                    <TextBlock x:Name="RegError" Foreground="Tomato" Margin="0,10,0,0"/>
+                </StackPanel>
+            </TabItem>
+        </TabControl>
+    </Grid>
+</Window>
